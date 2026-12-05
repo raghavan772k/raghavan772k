@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 936 110" width="936" height="110" role="img" aria-label="End of transmission">
-<title>End of transmission</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 936 110" width="936" height="110" role="img" aria-label="Open to full-stack roles">
+<title>Open to full-stack roles</title>
 <defs><style>
 .mono{font-family:'Share Tech Mono','Consolas','Courier New',monospace}
 .orb{font-family:'Orbitron','Segoe UI','Arial Black',sans-serif;font-weight:700}
@@ -151,6 +151,6 @@
 <use href="#fsg" x="984" y="104"/>
 </g></g>
 <rect x="250" y="2" width="436" height="34" fill="#020805" opacity=".92"/>
-<text x="468" y="25" text-anchor="middle" class="mono" font-size="15" fill="#19e6ff" letter-spacing="2">// END OF TRANSMISSION</text>
+<text x="468" y="25" text-anchor="middle" class="mono" font-size="15" fill="#19e6ff" letter-spacing="2">// OPEN TO FULL-STACK ROLES</text>
 <rect class="blink" x="682" y="14" width="9" height="14" fill="#00ff9c"/>
 </svg>
