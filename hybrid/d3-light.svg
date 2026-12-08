@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 936 48" width="936" height="48" aria-hidden="true">
+<defs><pattern id="sg" width="16" height="8" patternUnits="userSpaceOnUse"><g fill="none" stroke="#25376A" stroke-width="1"><circle cx="0" cy="4" r="8"/><circle cx="0" cy="4" r="5"/><circle cx="16" cy="4" r="8"/><circle cx="16" cy="4" r="5"/><circle cx="8" cy="8" r="8"/><circle cx="8" cy="8" r="5"/></g></pattern></defs>
+<rect x="9" y="9" width="40" height="34" fill="#D8372B"/><rect x="6" y="6" width="40" height="34" fill="#111111"/>
+<text x="26" y="30" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-weight="700" font-size="17" fill="#FAF8F1">03</text>
+<circle cx="41" cy="11" r="2.4" fill="#FFB340"/>
+<g transform="translate(72 23)" fill="#C74A63" fill-opacity=".85"><ellipse cx="0" cy="-6" rx="4" ry="6" transform="rotate(0)"/><ellipse cx="0" cy="-6" rx="4" ry="6" transform="rotate(72)"/><ellipse cx="0" cy="-6" rx="4" ry="6" transform="rotate(144)"/><ellipse cx="0" cy="-6" rx="4" ry="6" transform="rotate(216)"/><ellipse cx="0" cy="-6" rx="4" ry="6" transform="rotate(288)"/><circle r="2" fill="#F1EDE2"/></g>
+<rect x="94" y="21" width="836" height="3" fill="#111111"/>
+<rect x="94" y="28" width="836" height="8" fill="url(#sg)" opacity=".7"/></svg>
